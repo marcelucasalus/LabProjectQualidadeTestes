@@ -1,0 +1,16 @@
+{
+  "priority": 1,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/customers/cust-dataquery-slow/risk-score"
+  },
+  "response": {
+    "status": 200,
+    "fixedDelayMilliseconds": 5000,
+    "jsonBody": {
+      "customerId": "cust-dataquery-slow",
+      "score": 15,
+      "riskLevel": "low"
+    }
+  }
+}

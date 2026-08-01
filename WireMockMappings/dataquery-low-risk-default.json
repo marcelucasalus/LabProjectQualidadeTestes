@@ -1,0 +1,15 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPathPattern": "/api/customers/.*/risk-score"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "customerId": "default",
+      "score": 10,
+      "riskLevel": "low"
+    }
+  }
+}

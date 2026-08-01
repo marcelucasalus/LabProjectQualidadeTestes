@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/payments",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.[?(@.amount == 8888)]"
+      }
+    ]
+  },
+  "response": {
+    "fault": "CONNECTION_RESET_BY_PEER"
+  }
+}

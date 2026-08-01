@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/payments",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.[?(@.amount == 9999)]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "fixedDelayMilliseconds": 5000,
+    "jsonBody": {
+      "status": "approved_but_late"
+    }
+  }
+}

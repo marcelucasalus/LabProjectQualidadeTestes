@@ -1,0 +1,15 @@
+{
+  "priority": 1,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/customers/cust-fraud-9000/risk-score"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "customerId": "cust-fraud-9000",
+      "score": 95,
+      "riskLevel": "high"
+    }
+  }
+}

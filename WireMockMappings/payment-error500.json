@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/payments",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.[?(@.amount == 5000)]"
+      }
+    ]
+  },
+  "response": {
+    "status": 500,
+    "body": "Internal Server Error"
+  }
+}

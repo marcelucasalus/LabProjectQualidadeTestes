@@ -1,0 +1,11 @@
+{
+  "priority": 1,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/customers/cust-dataquery-error/risk-score"
+  },
+  "response": {
+    "status": 500,
+    "body": "Internal Server Error"
+  }
+}

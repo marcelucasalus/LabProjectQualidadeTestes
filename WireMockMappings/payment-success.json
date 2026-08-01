@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/payments",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.[?(@.amount < 1000)]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "status": "approved"
+    }
+  }
+}
